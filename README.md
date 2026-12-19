@@ -8,7 +8,7 @@
 
 ![Client Side](https://img.shields.io/badge/100%25-CLIENT--SIDE-b87333?style=flat-square) ![No Tracking](https://img.shields.io/badge/DATA_SAVED-ZERO-b87333?style=flat-square)
 
-I build tools I need for casework, then release them free. It's a business model if you don't think about it.Everything here runs client-side in your browser. No accounts, no tracking, no server logs, and nothing saved on my end. If something breaks or an agency moves a public-record portal, I fix it.
+I build tools as I need them, then release them free. Everything here runs client-side in your browser. No accounts, no tracking, no server logs.
 
 ### WHAT'S IN THE VAULT
 
