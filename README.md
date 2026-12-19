@@ -17,7 +17,7 @@ I build and code what I need when I need it, then release it for free. Everythin
 Web-native entity analysis module for digital footprinting and open-source verification across usernames, emails, phones, and domains.
 
 [![The OSINT Grid](https://img.shields.io/badge/The_OSINT_Grid-b87333?style=flat-square)](https://theosintvault.io)  
-Structured directory of 4,500+ verified federal, state, county, court, property, inmate, and business public record search engines.
+Structured directory of 3,694 listed federal, state, county, court, property, inmate, and business public record sources.
 
 [![TELLTALE](https://img.shields.io/badge/TELLTALE-b87333?style=flat-square)](https://theosintvault.io)  
 Command-line utility for stylometric analysis, linguistic pattern evaluation, and synthetic text detection.
