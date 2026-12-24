@@ -14,7 +14,7 @@ I build what I need, release it free.
 
 | Repository | What is in it | Live tool |
 |---|---|---|
-| [theosintvault](https://github.com/theosintvault/theosintvault) | This profile README and a small README validation workflow. | [Website](https://theosintvault.io) |
+| [theosintvault](https://github.com/theosintvault/theosintvault) | Profile README and license. | [Website](https://theosintvault.io) |
 | [osint-grid](https://github.com/theosintvault/osint-grid) | JSON public-record catalog, schema, Python search/export utility, documentation, and validation workflows. | [OSINT Grid](https://theosintvault.io/osint-grid) |
 | [VaultX](https://github.com/theosintvault/VaultX) | Python CLI that creates starting URLs for email addresses and usernames, plus separate search and lookup functions. | Python package. No separate hosted page. |
 | [OMERTA](https://github.com/theosintvault/OMERTA) | Runnable Python passive collection engine, CLI, tests, and project documentation. | [OMERTA](https://theosintvault.io/omerta) |
