@@ -16,7 +16,7 @@ I build what I need, release it free.
 |---|---|---|
 | [theosintvault](https://github.com/theosintvault/theosintvault) | This profile README and a small README validation workflow. | [Website](https://theosintvault.io) |
 | [osint-grid](https://github.com/theosintvault/osint-grid) | JSON public-record catalog, schema, Python search/export utility, documentation, and validation workflows. | [OSINT Grid](https://theosintvault.io/osint-grid) |
-| [VaultX](https://github.com/theosintvault/VaultX) | Python package and CLI code for query generation and entity pivots, plus tests and local data files. | Python package. No separate hosted page. |
+| [VaultX](https://github.com/theosintvault/VaultX) | Python CLI that creates starting URLs for email addresses and usernames, plus separate search and lookup functions. | Python package. No separate hosted page. |
 | [TELLTALE](https://github.com/theosintvault/TELLTALE) | Documentation, stylesheet, and tests. The production HTML application is maintained in the separate website workspace. | [TELLTALE](https://theosintvault.io/telltale) |
 | [OMERTA](https://github.com/theosintvault/OMERTA) | Runnable Python passive collection engine, CLI, tests, and project documentation. | [OMERTA](https://theosintvault.io/omerta) |
 | [CLOCKEDF12](https://github.com/theosintvault/CLOCKEDF12) | Chromium extension source, manifest, side panel, evidence modules, permissions notes, and store assets. | [Extension source](https://github.com/theosintvault/CLOCKEDF12) |
