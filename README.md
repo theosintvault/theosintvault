@@ -4,36 +4,38 @@
 
 I build what I need, release it free.
 
-[theosintvault.io](https://theosintvault.io) is the home page for my public-record directory and investigative tools. Browser-based tools handle data in the browser, and each tool page describes its own storage and network behavior.
+[theosintvault.io](https://theosintvault.io) hosts free, browser-based OSINT tools. They run in the user's browser without accounts, tracking, or API keys. Searches and case data are not routed through my servers.
+
+The live web applications are closed-source. Their application code is not in these GitHub repositories. GitHub holds the public JSON datasets, schemas, bookmarklets, CLI utilities, documentation, tests, and issue trackers.
 
 ## The OSINT Grid
 
-[**The OSINT Grid**](https://theosintvault.io/osint-grid) lists **3,694 public-record sources** across 63 federal entries and 3,631 state and district entries. The catalog is available in [the GitHub repository](https://github.com/theosintvault/osint-grid) as JSON, with a Python command-line utility for searching and exporting it.
+[**The OSINT Grid**](https://theosintvault.io/osint-grid) contains **3,694 public-record links**: 63 federal entries and 3,631 state and district entries. The repository has the full JSON catalog, its schema, validation tests, and a Python CLI helper.
 
-## Repositories
+If a state or county portal moves, a link dies, or you know a public-record source worth adding, [open an issue](https://github.com/theosintvault/osint-grid/issues) or submit a pull request. Include the agency, jurisdiction, and source URL.
 
-| Repository | What is in it | Live tool |
-|---|---|---|
-| [theosintvault](https://github.com/theosintvault/theosintvault) | Profile README and license. | [Website](https://theosintvault.io) |
-| [osint-grid](https://github.com/theosintvault/osint-grid) | JSON public-record catalog, schema, Python search/export utility, documentation, and validation workflows. | [OSINT Grid](https://theosintvault.io/osint-grid) |
-| [VaultX](https://github.com/theosintvault/VaultX) | Python CLI that creates starting URLs for email addresses and usernames, plus separate search and lookup functions. | Python package. No separate hosted page. |
-| [OMERTA](https://github.com/theosintvault/OMERTA) | Runnable Python passive collection engine, CLI, tests, and project documentation. | [OMERTA](https://theosintvault.io/omerta) |
-| [CLOCKEDF12](https://github.com/theosintvault/CLOCKEDF12) | Chromium extension source, manifest, side panel, evidence modules, permissions notes, and store assets. | [Extension source](https://github.com/theosintvault/CLOCKEDF12) |
-| [osint-investigation-notebook](https://github.com/theosintvault/osint-investigation-notebook) | Python text extraction and structuring code, tests, and package metadata. Document-file extraction is not implemented in this Python module. | [Note Organizer](https://theosintvault.io/investigation-notebook) |
-| [osint-report-composer](https://github.com/theosintvault/osint-report-composer) | Python report model, JSON persistence, Markdown/text export, validation, and tests. | [Report Composer](https://theosintvault.io/report-composer) |
-| [google-dork-generator](https://github.com/theosintvault/google-dork-generator) | Python query builder, package metadata, and tests. | [Google Dork Generator](https://theosintvault.io/google-dork-generator) |
-| [multi-search-launcher](https://github.com/theosintvault/multi-search-launcher) | Python asynchronous search launcher, dependency list, and tests. | [Multi-Search Launcher](https://theosintvault.io/multi-search-launcher) |
-| [osint-bookmarklet-library](https://github.com/theosintvault/osint-bookmarklet-library) | JavaScript bookmarklet definitions, Python catalog code, package metadata, and tests. | [Bookmarklet Library](https://theosintvault.io/osint-bookmarklet-library) |
-| [vaulttrace-imei](https://github.com/theosintvault/vaulttrace-imei) | Python IMEI/TAC parsing, bundled data, CLI, and optional online TAC lookup code. | Python package. No separate hosted page. |
-| [theosintvault-content](https://github.com/theosintvault/theosintvault-content) | Python utilities and reference material. Its older OMERTA file is a prototype, not the current engine. | [Website](https://theosintvault.io) |
-| [OSINT-Framework](https://github.com/theosintvault/OSINT-Framework) | Fork of the upstream OSINT Framework resource catalog. | [Upstream site](https://osintframework.com) |
-| [awesome-osint](https://github.com/theosintvault/awesome-osint) | Curated OSINT resource list and site configuration. | [Repository](https://github.com/theosintvault/awesome-osint) |
-| [osint_stuff_tool_collection](https://github.com/theosintvault/osint_stuff_tool_collection) | Fork of cipher387's OSINT resource collection. | [Upstream project](https://github.com/cipher387/osint_stuff_tool_collection) |
-| [.github](https://github.com/theosintvault/.github) | Public organization profile copy and community-level GitHub files. | [Website](https://theosintvault.io) |
+## Tools
 
-## Hosted tools
+- **[Multi-Search Launcher](https://github.com/theosintvault/multi-search-launcher)**: Runs a username, email, phone number, or domain across multiple OSINT sites. Includes request delays to reduce rate-limit problems. [Open the tool](https://theosintvault.io/multi-search-launcher).
+- **[Google Dork Generator](https://github.com/theosintvault/google-dork-generator)**: Builds search queries for exposed files, open directories, and specific domains without memorizing operator syntax. [Open the tool](https://theosintvault.io/google-dork-generator).
+- **[OSINT Bookmarklet Library](https://github.com/theosintvault/osint-bookmarklet-library)**: One-click browser bookmarklets for pulling page metadata, extracting links, and pivoting on entities from the page you're viewing. [Open the library](https://theosintvault.io/osint-bookmarklet-library).
+- **[OSINT Investigation Notebook](https://github.com/theosintvault/osint-investigation-notebook)**: A browser scratchpad for logging leads, saving URLs, and tracking investigative pivots in browser storage. [Open the tool](https://theosintvault.io/investigation-notebook).
+- **[OSINT Report Composer](https://github.com/theosintvault/osint-report-composer)**: Turns investigation notes and saved evidence into an exportable report. [Open the tool](https://theosintvault.io/report-composer).
+- **[TELLTALE](https://github.com/theosintvault/TELLTALE)**: Command-line utility for stylometric analysis, text-pattern checks, and examining possible AI-generated writing. [Open the tool](https://theosintvault.io/telltale).
 
-- [TELLTALE](https://theosintvault.io/telltale) is hosted separately. Its production application source is not in the TELLTALE GitHub repository.
+## Other repositories
+
+| Repository | What is in it |
+|---|---|
+| [VaultX](https://github.com/theosintvault/VaultX) | Python CLI and lookup functions for investigative searches. |
+| [OMERTA](https://github.com/theosintvault/OMERTA) | Python engine for passive username, domain, IP, email-domain, and phone-format checks, with a CLI and tests. |
+| [CLOCKEDF12](https://github.com/theosintvault/CLOCKEDF12) | Chromium extension source, manifest, side panel, evidence modules, and tests. |
+| [VaultTrace IMEI](https://github.com/theosintvault/vaulttrace-imei) | Python IMEI/TAC parser, bundled data, CLI, and optional online TAC lookup code. |
+| [The OSINT Vault Content](https://github.com/theosintvault/theosintvault-content) | Older Python utilities, prototypes, and reference material. |
+| [OSINT-Framework](https://github.com/theosintvault/OSINT-Framework) | Fork of the upstream OSINT Framework resource catalog. |
+| [Awesome OSINT](https://github.com/theosintvault/awesome-osint) | Fork of an OSINT resource list. |
+| [OSINT Stuff Tool Collection](https://github.com/theosintvault/osint_stuff_tool_collection) | Fork of cipher387's OSINT resource collection. |
+| [.github](https://github.com/theosintvault/.github) | Organization profile and community files. |
 
 ## Elsewhere
 
