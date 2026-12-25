@@ -1,8 +1,8 @@
 # The OSINT Vault
 
-**I investigate. I build better tools.**
+** I have a passion for giving myself unnecessary work**
 
-I build what I need, release it free.
+I build investigative tools when I need them, and release them for free.
 
 [theosintvault.io](https://theosintvault.io) hosts free, browser-based OSINT tools. They run in the user's browser without accounts, tracking, or API keys. Searches and case data are not routed through my servers.
 
