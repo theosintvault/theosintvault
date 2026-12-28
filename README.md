@@ -21,7 +21,7 @@ If a state or county portal moves, a link dies, or you know a public-record sour
 - **[OSINT Bookmarklet Library](https://github.com/theosintvault/osint-bookmarklet-library)**: One-click browser bookmarklets for pulling page metadata, extracting links, and pivoting on entities from the page you're viewing. [Open the library](https://theosintvault.io/osint-bookmarklet-library).
 - **[OSINT Investigation Notebook](https://github.com/theosintvault/osint-investigation-notebook)**: A browser scratchpad for logging leads, saving URLs, and tracking investigative pivots in browser storage. [Open the tool](https://theosintvault.io/investigation-notebook).
 - **[OSINT Report Composer](https://github.com/theosintvault/osint-report-composer)**: Turns investigation notes and saved evidence into an exportable report. [Open the tool](https://theosintvault.io/report-composer).
-- **[TELLTALE](https://github.com/theosintvault/TELLTALE)**: Command-line utility for stylometric analysis, text-pattern checks, and examining possible AI-generated writing. [Open the tool](https://theosintvault.io/telltale).
+- **[TELLTALE](https://github.com/theosintvault/TELLTALE)**: Command-line utility for text-pattern checks and authorship analysis. [Open the tool](https://theosintvault.io/telltale).
 
 ## Other repositories
 
